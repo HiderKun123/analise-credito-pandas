@@ -1,6 +1,6 @@
 # analise-credito-pandas
 Projeto de análise de dados de cartão de crédito
-# Entendendo o Comportamento Financeiro: Uma Análise de Crédito
+# Estudo estatístico de inadimplência e gastos em cartões de crédito utilizando python e pandas
 
 Este repositório guarda o meu estudo sobre o comportamento de gastos e pagamentos de uma base de clientes de cartão de crédito.
 
